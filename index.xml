@@ -5,12 +5,23 @@
     <link>https://dshardman.github.io/</link>
       <atom:link href="https://dshardman.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Dr David Hardman</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://dshardman.github.io/media/icon_hu9d558420c7118401edbc78d30d177da6_214587_512x512_fill_lanczos_center_3.png</url>
       <title>Dr David Hardman</title>
       <link>https://dshardman.github.io/</link>
     </image>
+    
+    <item>
+      <title>First Place Award - Best UK Robotics PhD</title>
+      <link>https://dshardman.github.io/post/queenmary/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://dshardman.github.io/post/queenmary/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Photo coming soon&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;On 7th December, I was awarded first place in the 2024 best UK PhD in robotics by the Centre for Advanced Robotics at Queen Mary as part of their &lt;em&gt;Celebrating 10 Years of Advanced Robotics at Queen Mary&lt;/em&gt; event. Thank you again to the award organisers and committee, and congratulations to the other 2024 and 2025 winners announced on the day!&lt;/p&gt;
+&lt;p&gt;A copy of my thesis &lt;em&gt;Multimodal Soft Sensor Design through Single-Material Information Structuring&lt;/em&gt; is available &lt;a href=&#34;https://www.repository.cam.ac.uk/items/f94d1f1d-a346-4c58-8cdc-8a3fd03f2d1b&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Contact Shape Reconstruction for EIT Tactile Sensing with Cross-Geometry Transfer</title>
